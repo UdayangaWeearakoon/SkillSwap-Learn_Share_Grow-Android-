@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="#00FFFFFF" /> <!-- Background color of the button -->
+    <stroke android:width="2dp" android:color="#FFFFFF" /> <!-- Stroke width and color -->
+    <corners android:radius="24dp" /> <!-- Optional: Rounded corners -->
+</shape>

@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Skill Swap</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="onboarding_image">Illustration of a welcome screen with a hand waving.</string>
+    <string-array name="skill_categories">
+        <item>Programming</item>
+        <item>Design</item>
+        <item>Marketing</item>
+        <item>Music</item>
+        <item>Writing</item>
+        <item>Photography</item>
+        <item>Fitness</item>
+    </string-array>
+</resources>
